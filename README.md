@@ -60,6 +60,4 @@ This will launch the server and client windows automatically.
 4. Type a message in either window and click `Send`
 5. Click `Recieve` to fetch incoming messages from the socket
 
-## License
 
-This project is provided as a simple educational example and is free to use and modify.
